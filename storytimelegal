@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+     <html lang="en">
+     <head>
+       <meta charset="UTF-8" />
+       <meta name="viewport" content="width=device-width,
+     initial-scale=1.0" />
+       <title>Storytime — Privacy Policy</title>
+       <style>
+         body {
+           font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+     sans-serif;
+           max-width: 680px;
+           margin: 60px auto;
+           padding: 0 24px 80px;
+           color: #222;
+           line-height: 1.7;
+         }
+         h1 { font-size: 2rem; margin-bottom: 4px; }
+         h2 { font-size: 1.1rem; margin-top: 2rem; }
+         p, li { font-size: 0.97rem; }
+         ul { padding-left: 1.4em; }
+         a { color: #0070f3; }
+         .subtitle { color: #666; font-size: 0.9rem; margin-bottom:
+     2rem; }
+         hr { border: none; border-top: 1px solid #eee; margin: 2.5rem
+     0; }
+       </style>
+     </head>
+     <body>
+
+       <h1>Privacy Policy</h1>
+       <p class="subtitle">Storytime &mdash; Last updated March 29,
+     2026</p>
+
+       <p>Storytime is an AI-powered bedtime story app for children.
+     This privacy policy explains how the app handles information.</p>
+
+       <h2>No Personal Data Collected</h2>
+       <p>Storytime does not collect, store, or transmit any personal
+     information from children or parents. The app does not require an
+     account, login, or any form of registration.</p>
+
+       <h2>How the App Works</h2>
+       <p>When you create a story, the story preferences you choose
+     (such as a child's first name, character names, and theme) are
+     sent to a server-side proxy operated by the developer. The proxy
+     forwards the request to an AI service to generate the story. No
+     personally identifiable information is stored by the proxy —
+     requests are processed and discarded. Generated stories are saved
+     locally on your device only.</p>
+
+       <h2>Local Storage Only</h2>
+       <p>Your story library and reading preferences are stored locally
+      on your device using Apple's SwiftData framework. This data never
+      leaves your device and is not synced to any cloud service or
+     backend server.</p>
+
+       <h2>No Analytics or Tracking</h2>
+       <p>Storytime contains no analytics SDKs, advertising frameworks,
+      or device tracking of any kind. The following frameworks are
+     explicitly not present in the app: Firebase, Mixpanel, Amplitude,
+     Sentry, Crashlytics, and AppTrackingTransparency.</p>
+
+       <h2>No Third-Party Data Sharing</h2>
+       <p>Storytime does not share any user data with third parties.
+     Story generation requests are processed through a proxy that
+     transmits only the story prompt — no device identifiers, names, or
+      other personal information are included.</p>
+
+       <h2>Children's Privacy (COPPA)</h2>
+       <p>Storytime is designed for use by young children with parental
+      supervision. The app complies with the Children's Online Privacy
+     Protection Act (COPPA). We do not knowingly collect, use, or
+     disclose personal information from children under 13. No personal
+     information is collected from any user, regardless of age.</p>
+
+       <h2>Subscriptions</h2>
+       <p>Storytime offers an optional subscription managed through
+     Apple's App Store. All billing is handled entirely by Apple. The
+     developer does not have access to your payment information.</p>
+
+       <h2>Changes to This Policy</h2>
+       <p>If this privacy policy changes, the updated version will be
+     posted at this URL with a revised date.</p>
+
+       <hr />
+
+       <h2>Contact</h2>
+       <p>Questions about this privacy policy? Contact us at <a href="m
+     ailto:storytimehelp@gmail.com">storytimehelp@gmail.com</a>.</p>
+
+     </body>
+     </html>
